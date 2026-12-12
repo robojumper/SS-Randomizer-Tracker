@@ -82,6 +82,11 @@ export function getAllowedStartingEntrances(
                     return def.province !== 'The Sky';
                 case 'Any':
                     return true;
+                case 'Major Sky & Surface':
+                    return (
+                        def.subtype === 'bird-statue-entrance' ||
+                        def.subtype === 'major-sky-entrance'
+                    );
                 default:
                     return true;
             }

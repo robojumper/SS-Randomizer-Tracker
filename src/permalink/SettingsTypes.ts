@@ -54,6 +54,7 @@ export interface AllTypedOptions
         | 'randomize-entrances'
         | 'logic-mode'
         | 'open-et'
+        | 'random-start-entrance'
     > {
     // <= 2.2.0 open-et is a boolean
     'open-et': GeneratedOptions['open-et'] | boolean;
@@ -92,6 +93,12 @@ export interface AllTypedOptions
         | 'Normal'
         | 'Beatable Only'
         | 'Beatable Then Banned';
+
+    // Major Sky & Surface entrance
+    // https://github.com/YourAverageLink/ssrando/pull/12
+    'random-start-entrance':
+        | GeneratedOptions['random-start-entrance']
+        | 'Major Sky & Surface';
 }
 
 export type TypedOptions = Pick<AllTypedOptions, LogicOption>;
